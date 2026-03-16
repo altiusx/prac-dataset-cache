@@ -1,0 +1,10 @@
+[
+    { "op": "put", "key": "dataset_1", "value": "Population Data" },
+    { "op": "put", "key": "dataset_2", "value": "GDP Data" },
+    { "op": "put", "key": "dataset_3", "value": "Unemployment Data" },
+    { "op": "get", "key": "dataset_1" },
+    { "op": "put", "key": "dataset_4", "value": "CPI Data" },
+    { "op": "get", "key": "dataset_2" },
+    { "op": "get", "key": "dataset_3" },
+    { "op": "get", "key": "dataset_4" }
+]
